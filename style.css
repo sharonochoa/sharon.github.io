@@ -1,0 +1,1118 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    background-color: #cfcfcf;
+    color: #000;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+body.modo-oscuro {
+    background-color: #111;
+    color: #fff;
+}
+
+/* Esto asegura que todos los textos cambien */
+body.modo-oscuro h1,
+body.modo-oscuro h2,
+body.modo-oscuro h3,
+body.modo-oscuro .claro{
+    color: #fff;
+}
+body.modo-oscuro header{
+    background-color: #949494;
+}
+
+
+
+header{
+    height: 46px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    position: sticky; top: 0;
+    z-index: 1000;
+}
+.madre{
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    width: 100%;
+    display: flex;
+}
+.bt{
+    font-size: 17.7px;
+    color: rgb(0, 0, 0);
+    padding: 5px 12px 5px 12px;
+}
+.bt:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgba(175, 169, 169, 0.89);
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.menu{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Kantumruy', sans-serif;
+}
+.opciones{
+    width: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.capa{
+    position: absolute;
+    height: 72vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.637);
+    position: absolute;
+    font-family: 'Protest Riot', sans-serif;
+    font-size: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+.logo{
+    font-family: 'Protest Riot', sans-serif;
+    font-size: 36px;
+    margin-left: 5%;
+    margin-top: 1px;
+}
+p{
+    color: rgb(219, 165, 16);
+    
+}
+span{
+    color: rgba(253, 176, 124, 0.747);
+}
+
+.submenu-container {
+    position: relative;
+}
+
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;               /* Lo colocamos al centro horizontal */
+    transform: translateX(-50%); /* Lo movemos para que quede alineado al centro */
+    background-color: white;
+    border-radius: 12px; /* esquinas redondeadas */
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    display: none;
+    padding: 15px;
+    min-width: 200px;
+    z-index: 999;
+    text-align: left;
+}
+
+.submenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.submenu ul li {
+    padding: 8px 0;
+}
+
+.submenu ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.submenu ul li a:hover {
+    color: rgb(219, 165, 16);
+}
+
+.submenu-container:hover .submenu {
+    display: block;
+}
+
+
+h1{
+   margin-top: -100px;
+    font-family: 'Kantumruy', sans-serif;
+    color: rgb(34, 34, 34);
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+.accesorios {
+    padding: 20px;
+    background-color: rgba(253, 176, 124, 0);
+}
+
+.container {
+    margin-top: 35px;
+    margin-bottom: 30px;
+    justify-self: center;
+    background-color: rgba(243, 185, 147, 0.719);
+    width: 1250px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center; /* <-- Centramos las tarjetas */
+    gap: 10px; /* <-- Espacio fijo entre tarjetas */
+    padding: 20px;
+    box-sizing: border-box;
+    flex-wrap: nowrap; /* <-- Importante para que no bajen nunca */
+    overflow: hidden; /* <-- Por si el espacio es muy pequeño */
+
+}
+
+
+.carousel-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin: 25px 0;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card {
+    margin: 0 5px;
+    background-color: rgba(253, 176, 124, 0.479);
+    border-radius: 20px;
+    text-align: center;
+
+    flex: 0 0 calc((1200px - 30px) / 4); /* ancho fijo para 4 tarjetas con 3 gaps */
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
+.card .imagen img {
+    width: 90%;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 5px;
+    margin-left: 13px;
+}
+
+.anillos{
+    background-color: #cfcfcf;
+}
+.anillos1{
+    background-color: #ffffffa8;
+    margin-bottom: -10px;
+}
+.prev, .next {
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+
+.imagen {
+    position: relative;
+    width: 270px; /* tamaño fijo */
+    height: 330px;
+    flex-shrink: 0; /* evita que se comprima o estire */
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* mantiene proporción y corta exceso */
+    border-radius: 20px;
+    display: block;
+}
+
+.imagen img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 330px;
+    width: 270px;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+.img-hover {
+    opacity: 0;
+}
+
+.imagen:hover .img-hover {
+    opacity: 1;
+}
+
+.imagen:hover .img-principal {
+    opacity: 0;
+}
+
+
+.descripcion {
+    height: 55px;
+    color: black;
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Kantumruy', sans-serif;
+    margin-bottom: -15px;
+}
+
+.precio {
+    color: rgb(37, 37, 37);
+    font-size: 18px;
+    font-family: 'Kantumruy', sans-serif;
+    font-weight: bold;
+}
+
+button.prev, button.next {
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 40%;
+    position: absolute;
+    z-index: 5;
+    transition: background 0.3s;
+}
+
+button.prev:hover, button.next:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+button.prev { left: 10px; }
+button.next { right: 10px; }
+
+.destacadas{
+    justify-self: center;
+    width: 83%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.eslogan{
+    text-align: center;
+    width: 100%;
+    height: 100px;
+    font-family: 'Kantumruy', sans-serif;
+}
+.eslogan p{
+    color: rgb(0, 0, 0);
+    font-size: 21px;
+    font-family: 'Kantumruy', sans-serif;
+}
+.contenido {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* Centrar el grid horizontalmente */
+}
+
+.card2 {
+    position: relative;
+    height: 380px;
+    width: 320px;
+    overflow: hidden;
+    padding: 0 0px;
+    margin: 0 10px;
+}
+
+.card2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.card2 p {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 3px 35px;
+    background-color: rgba(187, 187, 187, 0.575);
+    color: white;
+    font-size: 27px;
+    border-radius: 50px;
+    text-align: center;
+    font-family: 'Kantumruy', sans-serif;
+}
+.propósito{
+    text-align: center;
+    width: 83%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.final{
+    width: 60%;
+    margin-left: 30%;
+    margin-right: 50%;
+    text-align: center;
+    font-family: 'Kantumruy', sans-serif;
+    font-size: 21px;
+    margin-top: 15px;
+}
+.final p{
+    color: black;
+    font-family: 'Kantumruy', sans-serif;
+}
+.final2 p{
+    margin-top: -30px;
+    color: black;
+    width: 60%;
+    margin-left: 30%;
+    margin-right: 50%;
+    text-align: center;
+    font-family: 'Kantumruy', sans-serif;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+.video-fondo {
+    position: relative;
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    z-index: -1;
+}
+footer{
+    width: 100%;
+    height: 340px;
+    background-color: rgb(19, 19, 19);
+}
+.redes{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    background-color: rgb(19, 19, 19);
+}
+.logo2{
+    width: 70%;
+    display: flex;
+    justify-content:left;
+    align-items: center;
+    padding-left: 40px;
+}
+.redessi{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 4px;
+}
+.redessi a{
+    margin: 10px;
+    background-color: white;
+    border-radius: 110px;
+    height: 28px;
+}
+.redessi a:hover{
+    background-color: rgb(253, 176, 124);
+}
+.logo2 p{
+    font-size: 30px;
+    font-family: 'Protest Riot', sans-serif;
+}
+
+.logo2 span{
+    font-size: 30px;
+    font-family: 'Protest Riot', sans-serif;
+}
+
+.nosotros {
+    width: 100%;
+    height: 240px;
+    display: flex;
+    justify-content: space-around; /* separa columnas */
+    align-items: center;
+    background-color: rgb(59, 59, 59);
+}
+
+.columna p {
+    color: white;
+    font-family: 'Kantumruy', sans-serif;
+    font-size: 18px;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+.columna h5 {  
+    font-family: 'Kantumruy', sans-serif;
+    font-size: 20px;
+    color: black;
+}
+
+.columna p:hover {
+    color: rgb(253, 176, 124);
+}
+.fc{
+    width: 100%;
+    height: 47px;
+    border-bottom: 5px rgb(19, 19, 19);
+    background-color: rgb(19, 19, 19);
+    margin-top: 2px;
+}
+.copy p{
+    text-align: center;
+    font-family: 'Kantumruy', sans-serif;
+    color: rgb(214, 214, 214);
+    font-size: 16px;
+    margin-top: 10px;
+}
+.modo-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none; /* Sin borde */
+    background: linear-gradient(to right, black 50%, white 50%);
+    cursor: pointer;
+    position: fixed;
+    left: 30px;   /* Abajo a la izquierda */
+    bottom: 30px;
+    z-index: 999;
+    transition: transform 0.3s ease, background 0.5s ease;
+}
+/* Cambia degradado cuando está en modo oscuro */
+body.modo-oscuro .modo-btn {
+    background: linear-gradient(to right, white 50%, black 50%);
+}
+.modo-btn:hover {
+    transform: scale(1.1);
+}
+/* Tooltip dinámico */
+.modo-btn::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    left: 70px;
+    bottom: 50%;
+    transform: translateY(50%);
+    background-color: rgba(0,0,0,0.7);
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+.modo-btn:hover::after {
+    opacity: 1;
+}
+
+.cabeza{
+    display: flex;
+    justify-content: space-between; 
+    width: 1250px;
+    justify-self: center;
+    position: absolute;
+    padding: 20px 0;
+    
+}
+
+body.modo-oscuro.topp p
+body.modo-oscuro.derec p{
+    color: #c2c2c2;
+}
+
+.cabeza p{
+    font-size: 17px;
+    font-family: 'Kantumruy', sans-serif;
+    color: rgb(53, 53, 53);
+    font-weight: bold;
+}
+
+.transicion {
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.4s ease;
+}
+
+.transicion .card2 {
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background-color: white;
+}
+
+/* Imagen */
+.transicion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+/* Hover */
+.transicion:hover .card2 {
+    transform: perspective(800px) rotateX(-5deg) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* sombra pegada a la imagen */
+}
+
+.transicion:hover img {
+    transform: scale(1.1);
+}
+.descuento{
+    background-color: red;
+    font-size: 18px;
+    position: absolute;
+    z-index: 1;
+    padding-top: 1px;
+    margin-top: 5px;
+    margin-left: 13.2%;
+    color: #ffffff;
+    border-radius: 0 16px 0 0;
+    font-family: 'Kantumruy', sans-serif;
+}
+.descuent {
+    background-color: red;
+    font-size: 18px;
+    position: absolute;
+    z-index: 1;
+    padding-top: 1px;
+    margin-top: 5px;
+    margin-left: 8.2%;
+    color: #ffffff;
+    border-radius: 0 16px 0 0;
+    font-family: 'Kantumruy', sans-serif;
+}
+.des{
+    color: red;
+}
+.pant{
+    text-decoration: line-through;
+    color: rgb(75, 75, 75);
+}
+.IA {
+    display: flex;
+    position: fixed;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(to right, black 50%, white 50%);
+    cursor: pointer;
+    right: 30px;
+    bottom: 30px;
+    z-index: 999;
+    transition: transform 0.3s ease, background 0.5s ease;
+}
+
+.IA img {
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+}
+
+/* Chat lateral */
+.chat-ia {
+    position: fixed;
+    bottom: 0;
+    right: 100px; /* Justo al lado del botón */
+    width: 300px;
+    height: 400px;
+    background: #fff;
+    border-radius: 30px 30px 0 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transform: translateY(120%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 998;
+    font-family: 'Kantumruy', sans-serif;
+}
+body.modo-oscuro .chat-body{
+    background-color: #000;
+}
+body.modo-oscuro .mensaje.bot{
+    background-color: #555454;
+}
+body.modo-oscuro .mensaje.user{
+    background-color: #030a66;
+}
+body.modo-oscuro .chat-footer{
+    background-color: #7e7e7e;
+}
+
+
+.chat-ia.activo {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Encabezado del chat */
+.chat-header {
+    background: #7a546c;
+    color: white;
+    padding: 2px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Kantumruy', sans-serif;
+}
+
+/* Botón cerrar */
+.cerrar {
+    cursor: pointer;
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+/* Cuerpo del chat */
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    background: #f9f9f9;
+    overflow-y: auto;
+}
+
+.mensaje {
+    padding: 8px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    font-family: 'Kantumruy', sans-serif;
+}
+
+.bot {
+    background: #ffe4f1;
+    align-self: flex-start;
+}
+
+.user {
+    background: #d9fdd3;
+    align-self: flex-end;
+}
+
+/* Pie del chat */
+.chat-footer {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.chat-footer button {
+    margin-left: 5px;
+    padding: 8px 12px;
+    border: none;
+    background: #7a546c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.ai{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+.chat-footer {
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background: #fff;
+}
+
+.opciones {
+    display: flex;
+    gap: 5px;
+}
+
+.opciones button {
+    flex: 1 1 calc(50% - 5px);
+    padding: 6px;
+    border: none;
+    background: #53404f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.opciones button:hover {
+    background: #e057af;
+}
+
+.onda{
+    position: fixed;
+
+}
+.onda:before,
+.onda:after{
+    content: "";
+    position: absolute;
+    top: 1.1px;
+    left: 1.1px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: #f856a2;
+    animation: onda 1.7s infinite;
+    opacity: 0;
+}
+.onda:before{
+    animation-delay: 1s;
+}
+.onda:after{
+    animation-delay: 1.3s;
+}
+@keyframes onda {
+    0%{
+        transform: scale(1);
+    }
+    15%{
+        opacity: 1;
+    }
+    100%{
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+.onda img{
+    position: relative;
+    z-index: 2;
+}
+
+/* modal */
+/* === TIPOGRAFÍA GLOBAL === */
+body, .modal {
+  font-family: 'Kantumruy', sans-serif;
+}
+
+/* === MODAL BASE === */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-contenido {
+  background: #fff;
+  border-radius: 10px;
+  max-width: 1000px;
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+}
+
+/* Cerrar */
+.modal .cerrar {
+  position: absolute;
+  top: 7px; right: 25px;
+  font-size: 40px;
+  cursor: pointer;
+  color: #333333;
+}
+
+/* === CUERPO MODAL === */
+.modal-body {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* === BLOQUE DE IMÁGENES === */
+.modal-imagenes {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.modal-imagenes .img-secundaria {
+  width: 150px;
+  height: 160px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-imagenes .img-principal {
+  width: 380px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+/* === INFO DEL PRODUCTO === */
+.modal-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  font-family: 'Kantumruy', sans-serif;
+  flex: 1; /* ocupa el espacio restante del modal */
+  max-width: 390px; /* 👈 controla el ancho de la parte derecha */
+}
+
+.modal-info h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: -10px;
+}
+
+#modal-precio {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+  margin-left: -10px;
+}
+
+#modal-precio-secundario {
+  font-size: 16px;
+  color: #888;
+  text-decoration: line-through;
+  margin-top: -5px;
+  margin-left: -10px;
+}
+
+/* === DESCRIPCIÓN === */
+#modal-descripcion {
+  flex: 1;                /* ocupa todo el espacio disponible hasta los botones */
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-y: auto;        /* aparece scroll si se pasa */
+  padding-right: 8px;      /* deja espacio para la barra de scroll */
+  margin-left: -10px;
+  text-align: left;
+}
+
+
+/* === CANTIDAD === */
+.cantidad {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  margin-left: -10px;
+}
+
+.cantidad button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.cantidad input {
+  width: 45px;
+  height: 30px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* === BOTONES DE ACCIÓN === */
+.acciones {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  margin-left: -10px;
+}
+
+.acciones button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.acciones button:first-child {
+  background: #444;
+  color: #fff;
+}
+
+.acciones button:last-child {
+  background: #d32f2f;
+  color: #fff;
+}
+
+#btn-carrito { background: #ff9800; color: #fff; }
+#btn-comprar { background: #4caf50; color: #fff; }
+
+@keyframes fadeIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.oculto{
+    display: flex;
+    display: none;
+}
+
+.opciones {
+  position: relative; /* 👈 necesario para que el buscador se posicione respecto a este contenedor */
+}
+
+#search-box {
+  display: none;
+  position: absolute;
+  top: 35px;   /* 👈 aparece debajo del botón */
+  left: 0;     /* 👈 alineado con el ícono */
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  width: 220px;
+  z-index: 1000;
+}
+
+#search-box.active {
+  display: block;
+  animation: fadeSlide 0.3s ease forwards;
+}
+
+/* Input */
+#search-input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#search-box input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Kantumruy', sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Glow dorado al enfocarse */
+#search-box input[type="text"]:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+}
+
+
+/* Resultados */
+#search-results {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#search-results li {
+  padding: 6px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+#search-results li:hover {
+  background: #f0f0f0;
+}
+
+#search-results li {
+  padding: 6px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  opacity: 0;                  /* 👈 inicial invisible */
+  transform: translateY(5px);  /* 👈 un pequeño desplazamiento */
+  animation: fadeIn 0.3s ease forwards;
+}
+
+
+/* Animación */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Resaltado dentro del texto */
+.highlight {
+  color: #d4af37;       /* dorado */
+  font-weight: bold;
+  background-color: transparent;
+  padding: 0 2px;
+  border-radius: 3px;
+  transition: color 0.3s ease;
+}
+
+/* Hover sobre el resultado de búsqueda */
+#search-results li {
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Efecto al pasar el mouse */
+#search-results li:hover {
+  background: rgba(212, 175, 55, 0.15); /* dorado suave */
+  transform: translateX(4px);           /* leve movimiento */
+}
+
+/* Si dentro hay highlight, que brille más */
+#search-results li:hover .highlight {
+  color: #b8860b; /* un dorado más intenso */
+}
+
